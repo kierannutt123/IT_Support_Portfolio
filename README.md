@@ -12,37 +12,36 @@ It is designed to demonstrate both my technical understanding and the practical 
 
 ### End-User Guides
 
-- [Microsoft Teams](https://github.com/kierannutt123/Microsoft-Teams)
-- [OneDrive](https://github.com/kierannutt123/OneDrive)
-- [Microsoft Outlook](https://github.com/kierannutt123/Microsoft-Outlook)
-- [Microsoft Word](https://github.com/kierannutt123/Microsoft-Word)
-- [Microsoft Excel](https://github.com/kierannutt123/Microsoft-Excel)
-- [General Keyboard Shortcuts](https://github.com/kierannutt123/General-Keyboard-Shortcuts)
-- [Passwords and Sign-In](https://github.com/kierannutt123/Passwords-Sign-In)
+- [Microsoft Teams](https://github.com/kierannutt123/Microsoft-Teams) – Chat, meetings, channels and file collaboration
+- [OneDrive](https://github.com/kierannutt123/OneDrive) – File storage, syncing and sharing
+- [Microsoft Outlook](https://github.com/kierannutt123/Microsoft-Outlook) – Email, calendars and mailbox management
+- [Microsoft Word](https://github.com/kierannutt123/Microsoft-Word) – Document creation, formatting and collaboration
+- [Microsoft Excel](https://github.com/kierannutt123/Microsoft-Excel) – Spreadsheets, formulas and data basics
+- [General Keyboard Shortcuts](https://github.com/kierannutt123/General-Keyboard-Shortcuts) – Common Windows and application shortcuts
+- [Passwords and Sign-In](https://github.com/kierannutt123/Passwords-Sign-In) – Passwords, MFA and common sign-in methods
 
 ### Administration & Identity
 
-- [Entra ID – Users and Groups](https://github.com/kierannutt123/Entra---Users-and-Groups)
-- [Entra ID – Conditional Access & Sign-In Logs](https://github.com/kierannutt123/Entra---Conditional-Access-Sign-In-Logs)
+- [Entra ID – Users and Groups](https://github.com/kierannutt123/Entra---Users-and-Groups) – User, group and access management
+- [Entra ID – Conditional Access & Sign-In Logs](https://github.com/kierannutt123/Entra---Conditional-Access-Sign-In-Logs) – MFA policies and sign-in troubleshooting
 
 ---
 
 ## Networking Fundamentals
 
-- [Network Fundamentals](https://github.com/kierannutt123/Network-Fundamentals)
-- [Network Commands](https://github.com/kierannutt123/Network-Commands)
+- [Network Fundamentals](https://github.com/kierannutt123/Network-Fundamentals) – Core networking concepts, protocols and services
+- [Network Commands](https://github.com/kierannutt123/Network-Commands) – Windows commands for network troubleshooting
 
 ---
 
 # Practical IT Support
-- [Troubleshooting Playbooks](https://github.com/kierannutt123/Troubleshooting-Playbooks)
-- [Ticket Management in Zendesk](https://github.com/kierannutt123/IT-Support-Case-Management-in-Zendesk)
+- [Troubleshooting Playbooks](https://github.com/kierannutt123/Troubleshooting-Playbooks) – Step-by-step guides for common IT issues
+- [Ticket Management in Zendesk](https://github.com/kierannutt123/IT-Support-Case-Management-in-Zendesk) – Helpdesk ticket handling and support workflows
 
 ## Windows Administration
-
-- [Windows Troubleshooting Tools](https://github.com/kierannutt123/Operating-System-Configuration-and-Management)
-- [Group Policies](https://github.com/kierannutt123/Group-Policies)
-- [Active Directory File Permissions](https://github.com/kierannutt123/ActiveDirectoryFilePermissions)
+- [Windows Troubleshooting Tools](https://github.com/kierannutt123/Operating-System-Configuration-and-Management) – Built-in Windows diagnostic and management tools
+- [Group Policies](https://github.com/kierannutt123/Group-Policies) – Windows Group Policy configuration and management
+- [Active Directory File Permissions](https://github.com/kierannutt123/ActiveDirectoryFilePermissions) – NTFS, share permissions and access control
 
 ## Online Tools and Resources 
 
