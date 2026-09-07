@@ -18,7 +18,6 @@ It is designed to demonstrate both my technical understanding and the practical 
 - [Microsoft Word](https://github.com/kierannutt123/Microsoft-Word) – Document creation, formatting and collaboration
 - [Microsoft Excel](https://github.com/kierannutt123/Microsoft-Excel) – Spreadsheets, formulas and data basics
 - [General Keyboard Shortcuts](https://github.com/kierannutt123/General-Keyboard-Shortcuts) – Common Windows and application shortcuts
-- [Passwords and Sign-In](https://github.com/kierannutt123/Passwords-Sign-In) – Passwords, MFA and common sign-in methods
 
 ### Administration & Identity
 
