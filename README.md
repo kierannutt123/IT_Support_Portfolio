@@ -23,6 +23,7 @@ It is designed to demonstrate both my technical understanding and the practical 
 
 - [Entra ID – Users and Groups](https://github.com/kierannutt123/Entra---Users-and-Groups) – User, group and access management
 - [Entra ID – Conditional Access & Sign-In Logs](https://github.com/kierannutt123/Entra---Conditional-Access-Sign-In-Logs) – MFA policies and sign-in troubleshooting
+- [Entra ID – Conditional Access Fundamentals](https://github.com/kierannutt123/Entra-ID-Conditional-Access-Fundamentals/blob/main/README.md) – Entra device enrollment, compliance monitoring and remediation
 - [Microsoft Intune – Device Enrollment & Compliance](https://github.com/kierannutt123/Microsoft-Intune-Device-Enrollment-Compliance/blob/main/README.md) – Entra device enrollment, compliance monitoring and remediation
 ---
 
