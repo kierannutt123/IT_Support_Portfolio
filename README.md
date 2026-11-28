@@ -30,7 +30,7 @@ It is designed to demonstrate both my technical understanding and the practical 
 ## Networking Fundamentals
 
 - [Network Fundamentals](https://github.com/kierannutt123/Network-Fundamentals) – Core networking concepts, protocols and services
-- [Network Commands](https://github.com/kierannutt123/Network-Commands) – Windows commands for network troubleshooting
+- [Network Commands](https://github.com/kierannutt123/Network-Commands/blob/main/.md) – Windows commands for network troubleshooting
 
 ---
 
